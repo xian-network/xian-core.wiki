@@ -1,2 +1,2 @@
-## Xian Chain IDs:
+## Chain IDs:
 Testnet: `xian-testnet-2`

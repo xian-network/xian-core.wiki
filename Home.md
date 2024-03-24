@@ -1,2 +1,2 @@
 ## Chain IDs:
-Testnet: `xian-testnet-2`
+Testnet: `xian-testnet-1`
